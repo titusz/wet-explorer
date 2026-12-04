@@ -1,5 +1,25 @@
 [
   {
+    "id": "CC-MAIN-2026-47",
+    "label": "November 2026",
+    "year": 2026,
+    "pages": 2200000000,
+    "files": 100000,
+    "wetTiB": 6.03
+  },
+  {
+    "id": "CC-MAIN-2026-43",
+    "label": "October 2026",
+    "year": 2026,
+    "pages": 2160000000
+  },
+  {
+    "id": "CC-MAIN-2026-39",
+    "label": "September 2026",
+    "year": 2026,
+    "pages": 2170000000
+  },
+  {
     "id": "CC-MAIN-2026-34",
     "label": "August 2026",
     "year": 2026,
